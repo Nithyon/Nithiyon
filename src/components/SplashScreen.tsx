@@ -91,12 +91,12 @@ export default function SplashScreen() {
           style={{ width: LOGO_SIZE, height: LOGO_SIZE }}
         >
           <Image
-            src="/favicon.ico"
-            alt=""
+            src="/nithiyon-mark-orbit.png"
+            alt="Nithiyon"
             width={LOGO_SIZE}
             height={LOGO_SIZE}
             priority
-            className="w-full h-full rounded-sm"
+            className="w-full h-full object-contain"
           />
         </div>
       </div>
