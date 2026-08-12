@@ -26,9 +26,9 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "Arinze Obiezue",
+  title: "Pokala Sai Nithin",
   description:
-    "Building within the orbits of AI, culture, and education.",
+    "AI/ML engineer and full-stack developer building practical systems.",
 };
 
 export default function RootLayout({

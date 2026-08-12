@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
+import Image from "next/image";
 
 const links = [
   { label: "Home", href: "#home", glyph: "◎", hoverColor: "hover:text-[#E8573A]" },
@@ -18,18 +18,19 @@ export default function Navigation() {
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-cream/80 backdrop-blur-sm border-b border-ink/5">
-      <div className="max-w-5xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div className="max-w-5xl mx-auto px-6 py-2 flex items-center justify-between">
         <a
           href="#home"
           className="flex items-center hover:opacity-80 transition-opacity"
         >
           <Image
             id="nav-logo"
-            src="/favicon.ico"
-            alt="A.O."
-            width={28}
-            height={28}
-            className="rounded-sm"
+            src="/nithiyon-mark-orbit.png"
+            alt="Nithiyon mark"
+            width={86}
+            height={86}
+            className="h-[4.5rem] w-[4.5rem] object-contain drop-shadow-[0_2px_4px_rgba(32,33,30,0.24)]"
+            priority
           />
         </a>
 

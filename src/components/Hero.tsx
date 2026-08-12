@@ -4,17 +4,15 @@ import { useEffect, useState } from "react";
 import { Glyph } from "./Glyph";
 
 const socials = [
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/arinzeobiezue" },
-  { label: "X", href: "https://www.x.com/heyarinze" },
-  { label: "Threads", href: "https://www.threads.com/@heyarinze" },
-  { label: "TikTok", href: "https://www.tiktok.com/@helloarinze" },
-  { label: "Wabi", href: "https://wabi.ai/@heyarinze" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/sai-nithin-pokala" },
+  { label: "GitHub", href: "https://github.com/Nithyon" },
+  { label: "Email", href: "mailto:sainithinpokala@gmail.com" },
 ];
 
 const orbitWords = [
-  { text: "ai", color: "text-blue" },
-  { text: "culture", color: "text-coral" },
-  { text: "education", color: "text-gold" },
+  { text: "AI/ML", color: "text-blue" },
+  { text: "full-stack", color: "text-coral" },
+  { text: "research", color: "text-gold" },
 ];
 
 function FlashingWords() {
@@ -62,9 +60,9 @@ export default function Hero() {
 
         {/* Name — levitating above the rest */}
         <h1 className="font-display text-5xl sm:text-7xl font-extrabold tracking-tight text-ink leading-[1.1] animate-float">
-          Arinze
+          Pokala Sai
           <br />
-          Obiezue
+          Nithin
           <span className="inline-block text-coral ml-2">
             <Glyph symbol="◆" className="text-2xl sm:text-3xl" />
           </span>
@@ -73,7 +71,7 @@ export default function Hero() {
         {/* Tagline */}
         <p className="mt-6 text-sm sm:text-base text-ink-light tracking-wide max-w-lg">
           <span className="text-coral glyph mr-1">▲</span>
-          building within the orbits of{" "}
+          building at the intersection of{" "}
           <FlashingWords />
         </p>
 
@@ -95,7 +93,7 @@ export default function Hero() {
         {/* Let's Chat button */}
         <div className="mt-6">
           <a
-            href="https://www.joinleland.com/coach/arinze-o"
+            href="mailto:sainithinpokala@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block stamp text-ink hover:text-coral hover:border-coral transition-colors cursor-pointer"

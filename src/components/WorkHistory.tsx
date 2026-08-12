@@ -15,7 +15,8 @@ interface Role {
   rotation: string;
 }
 
-const roles: Role[] = [
+const roles: Role[] = [];
+/*
   {
     org: "African Leadership University",
     title: "Inaugural Class · BSc Business Management",
@@ -90,7 +91,7 @@ const roles: Role[] = [
     incoming: true,
     rotation: "1deg",
   },
-];
+]; */
 
 export default function WorkHistory() {
   return (
@@ -102,7 +103,12 @@ export default function WorkHistory() {
         description="The path I'm walking"
       />
 
-      <div className="carousel-fade flex items-center overflow-x-auto snap-x snap-mandatory scrollbar-hide pb-4 -mx-6 px-6">
+      {roles.length === 0 ? (
+        <div className="border border-ink/10 bg-cream/50 p-8 text-center">
+          <p className="font-display text-2xl italic text-ink/75">Career details are coming soon.</p>
+          <p className="mt-2 text-xs leading-relaxed text-ink-light">I’m still shaping this part of the story. Check back soon.</p>
+        </div>
+      ) : <div className="carousel-fade flex items-center overflow-x-auto snap-x snap-mandatory scrollbar-hide pb-4 -mx-6 px-6">
         {roles.map((role, i) => (
           <Fragment key={role.org}>
             {/* Arrow connector */}
@@ -186,7 +192,7 @@ export default function WorkHistory() {
             </div>
           </Fragment>
         ))}
-      </div>
+      </div>}
     </section>
   );
 }

@@ -116,13 +116,13 @@ export default function About() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
         {/* Photo with transparent background */}
         <div className="md:col-span-1 flex flex-col items-center md:items-start gap-3">
-          <div className="relative w-48 h-64">
+          <div className="relative w-64 h-[22rem] md:w-72 md:h-[26rem]">
             <Image
               src={aboutData.photo}
-              alt="Arinze Obiezue"
+              alt="Pokala Sai Nithin"
               fill
-              className="object-contain"
-              sizes="192px"
+              className="object-contain object-bottom"
+              sizes="(max-width: 768px) 256px, 288px"
             />
           </div>
         </div>
@@ -142,7 +142,7 @@ export default function About() {
 
           {/* Decorative tags */}
           <div className="pt-4 flex gap-3 flex-wrap">
-            {["AI", "Education", "Media", "Culture", "Startups"].map((tag) => (
+            {["AI", "NLP", "Computer Vision", "Research"].map((tag) => (
               <span
                 key={tag}
                 className="stamp text-ink-light/60 hover:text-coral hover:border-coral transition-colors cursor-default"

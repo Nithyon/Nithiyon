@@ -1,34 +1,7 @@
 const socials = [
-  {
-    label: "LinkedIn",
-    href: "https://www.linkedin.com/in/arinzeobiezue",
-    glyph: "→",
-  },
-  {
-    label: "X",
-    href: "https://www.x.com/heyarinze",
-    glyph: "→",
-  },
-  {
-    label: "Threads",
-    href: "https://www.threads.com/@heyarinze",
-    glyph: "→",
-  },
-  {
-    label: "TikTok",
-    href: "https://www.tiktok.com/@helloarinze",
-    glyph: "→",
-  },
-  {
-    label: "Wabi",
-    href: "https://wabi.ai/@heyarinze",
-    glyph: "→",
-  },
-  {
-    label: "Email",
-    href: "mailto:heyarinze@gmail.com",
-    glyph: "→",
-  },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/sai-nithin-pokala" },
+  { label: "GitHub", href: "https://github.com/Nithyon" },
+  { label: "Email", href: "mailto:sainithinpokala@gmail.com" },
 ];
 
 export default function Footer() {
@@ -37,19 +10,12 @@ export default function Footer() {
       <div className="max-w-5xl mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-xs text-ink-light tracking-wide">
           <span className="glyph text-coral mr-1">◇</span>
-          Built by Arinze Obiezue & Claude Code
+          Built by Pokala Sai Nithin
         </p>
         <div className="flex items-center gap-6 flex-wrap justify-center">
-          {socials.map((s) => (
-            <a
-              key={s.label}
-              href={s.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="accent-link text-xs uppercase tracking-widest text-ink-light hover:text-coral transition-colors"
-            >
-              {s.label}{" "}
-              <span className="glyph text-[10px] ml-0.5">{s.glyph}</span>
+          {socials.map((social) => (
+            <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" className="accent-link text-xs uppercase tracking-widest text-ink-light hover:text-coral transition-colors">
+              {social.label} <span className="glyph text-[10px] ml-0.5">→</span>
             </a>
           ))}
         </div>
