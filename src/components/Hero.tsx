@@ -1,6 +1,3 @@
-"use client";
-
-import { useEffect, useState } from "react";
 import { Glyph } from "./Glyph";
 
 const socials = [
@@ -9,47 +6,12 @@ const socials = [
   { label: "Email", href: "mailto:sainithinpokala@gmail.com" },
 ];
 
-const orbitWords = [
-  { text: "AI/ML", color: "text-blue" },
-  { text: "full-stack", color: "text-coral" },
-  { text: "research", color: "text-gold" },
-];
-
-function FlashingWords() {
-  const [activeIndex, setActiveIndex] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setActiveIndex((prev) => (prev + 1) % orbitWords.length);
-    }, 600);
-    return () => clearInterval(interval);
-  }, []);
-
-  return (
-    <>
-      {orbitWords.map((word, i) => (
-        <span key={word.text}>
-          {i > 0 && (i === orbitWords.length - 1 ? ", and " : ", ")}
-          <span
-            className={`font-bold transition-colors duration-200 ${
-              i === activeIndex ? word.color : "text-ink"
-            }`}
-          >
-            {word.text}
-          </span>
-        </span>
-      ))}
-    </>
-  );
-}
-
 export default function Hero() {
   return (
     <section
       id="home"
       className="min-h-[85vh] flex flex-col justify-center max-w-5xl mx-auto px-6 pt-24"
     >
-      {/* Scattered decorative glyphs */}
       <div className="relative">
         <span className="absolute -top-8 -left-2 text-gold/30 text-2xl glyph select-none hidden sm:block">
           ✦
@@ -58,7 +20,6 @@ export default function Hero() {
           ⬡
         </span>
 
-        {/* Name — levitating above the rest */}
         <h1 className="font-display text-5xl sm:text-7xl font-extrabold tracking-tight text-ink leading-[1.1] animate-float">
           Pokala Sai
           <br />
@@ -68,14 +29,6 @@ export default function Hero() {
           </span>
         </h1>
 
-        {/* Tagline */}
-        <p className="mt-6 text-sm sm:text-base text-ink-light tracking-wide max-w-lg">
-          <span className="text-coral glyph mr-1">▲</span>
-          building at the intersection of{" "}
-          <FlashingWords />
-        </p>
-
-        {/* Social icons */}
         <div className="mt-5 flex items-center gap-4">
           {socials.map((s) => (
             <a
@@ -90,7 +43,6 @@ export default function Hero() {
           ))}
         </div>
 
-        {/* Let's Chat button */}
         <div className="mt-6">
           <a
             href="mailto:sainithinpokala@gmail.com"
@@ -102,7 +54,6 @@ export default function Hero() {
           </a>
         </div>
 
-        {/* Intro paragraph */}
         <div className="mt-8 max-w-xl relative">
           <span className="margin-note hidden lg:block">welcome</span>
           <p className="text-sm leading-relaxed text-ink-light">
@@ -113,7 +64,6 @@ export default function Hero() {
           </p>
         </div>
 
-        {/* Scroll hint */}
         <div className="mt-16 flex items-center gap-2 text-ink-light/40">
           <span className="text-xs uppercase tracking-widest">Scroll</span>
           <span className="text-sm animate-bounce">↓</span>
