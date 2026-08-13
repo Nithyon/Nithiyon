@@ -56,6 +56,10 @@ export default function Hero() {
 
         <div className="mt-8 max-w-xl relative">
           <span className="margin-note hidden lg:block">welcome</span>
+          <div className="mb-5 border-l-2 border-coral/60 pl-4 text-base sm:text-lg leading-relaxed text-ink">
+            <p>“What are you working on?”</p>
+            <p className="text-ink-light">“Whatever helps me understand the world a little better.”</p>
+          </div>
           <p className="text-sm leading-relaxed text-ink-light">
             Welcome to my digital living room. This is where I share some of
             what I&apos;m building, reading, listening to, and thinking about.
